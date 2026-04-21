@@ -22,7 +22,8 @@ connectDB();
 
 // API endponts for foodRoute
 
-app.use("api/food/", foodRouter);
+app.use("/api/food", foodRouter);
+app.use("/images", express.static("uploads"));
 
 // request data from server
 
